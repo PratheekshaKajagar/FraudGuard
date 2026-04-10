@@ -140,7 +140,3 @@ fraudguard/
 | `ANTHROPIC_API_KEY` | Claude API key for AI explanations  |
 
 ---
-
-## 📝 License
-
-MIT
