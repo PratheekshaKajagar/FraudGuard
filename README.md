@@ -4,7 +4,7 @@ A full-stack machine learning application that detects fraudulent transactions u
 
 ---
 
-## 📖 Overview
+## Overview
 
 FraudGuard provides:
 - **Risk Scorer** — input any transaction and get an instant fraud probability score with Claude AI explanation
@@ -14,7 +14,7 @@ FraudGuard provides:
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer      | Library                        |
 |------------|-------------------------------|
@@ -29,7 +29,7 @@ FraudGuard provides:
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. Clone and install
 
@@ -77,7 +77,7 @@ Open http://localhost:8501
 
 ---
 
-## 📂 Folder Structure
+## Folder Structure
 
 ```
 fraudguard/
@@ -108,7 +108,7 @@ fraudguard/
 
 ---
 
-## 🎨 Color Palette
+## Color Palette
 
 | Role         | Color   | Hex       |
 |--------------|---------|-----------|
@@ -120,7 +120,7 @@ fraudguard/
 
 ---
 
-## 📊 Model Performance (typical)
+## Model Performance (typical)
 
 | Metric     | Score  |
 |------------|--------|
@@ -133,10 +133,10 @@ fraudguard/
 
 ---
 
-## ⚙️ Environment Variables
+## Environment Variables
 
 | Variable            | Description                         |
 |---------------------|-------------------------------------|
-| `ANTHROPIC_API_KEY` | Claude API key for AI explanations  |
+| `GROQ_API_KEY`      | Groq API key                        |
 
 ---
